@@ -46,15 +46,16 @@ pnpx cdk deploy        # Deploy to AWS
 Run these commands from the `java/` directory:
 
 ```bash
-# Maven build (builds all modules)
-jenv exec mvn clean package
+# Maven Wrapper (JDK 25)
+jenv exec ./mvnw --version
+jenv exec ./mvnw clean package
 
 # Gradle build
 jenv exec ./gradlew build
 
 # Individual module builds
-cd blank-java && jenv exec mvn clean package
-cd blank-java-with-powertools && jenv exec mvn clean package
+jenv exec ./mvnw -pl :blank-java -am clean package
+jenv exec ./mvnw -pl :blank-java-with-powertools -am clean package
 ```
 
 ## Architecture
