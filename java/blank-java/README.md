@@ -15,21 +15,7 @@ References
 
 ## Build
 
-Use JDK 25 and run the following commands from the repository's `java/` directory.
-The Maven Wrapper downloads and caches Maven on first use, so you don't need to install Maven separately.
-On Windows, use `.\mvnw.cmd` in place of `./mvnw`.
-
-| Task | Command |
-| --- | --- |
-| Check Maven and Java versions | `./mvnw --version` |
-| Build and test this template | `./mvnw -pl :blank-java -am clean package` |
-| Build and test all templates | `./mvnw clean package` |
-| Run all tests | `./mvnw test` |
-| Install artifacts in the local Maven repository | `./mvnw clean install` |
-| Remove Maven build artifacts | `./mvnw clean` |
-
-Maven writes this template's deployment ZIP to `blank-java/target/`.
-To build all templates with Gradle, run `./gradlew clean build`.
+`./mvnw clean package` or `./gradlew clean build` in `java` directory.
 
 Tested with Gradle 9.3.0.
 
