@@ -1,5 +1,6 @@
 import { Template } from 'aws-cdk-lib/assertions';
 import * as cdk from 'aws-cdk-lib';
+import { expect, test } from '@jest/globals';
 import * as TS from '../lib/typescript-stack';
 
 test('TypeScript stack snapshot', () => {

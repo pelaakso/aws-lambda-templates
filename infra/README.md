@@ -2,7 +2,7 @@
 
 Using:
 
-- TypeScript
+- TypeScript 6.x
 - Node 24.x (at the time of writing the version supported by AWS Lambda)
 - pnpm 10.22.0 or later
 
@@ -12,9 +12,9 @@ Using:
 - `pnpm run watch` watch for changes and compile
 - `pnpm run test` perform the jest unit tests
 - `pnpm run snap -- -u` accept and update snapshot tests
-- `pnpx cdk --profile your-profile deploy` deploy this stack to AWS account/region
-- `pnpx cdk --profile your-profile diff` compare deployed stack with current state
-- `pnpx cdk --profile your-profile synth` emits the synthesized CloudFormation template
+- `pnpm exec cdk --profile your-profile deploy` deploy this stack to AWS account/region
+- `pnpm exec cdk --profile your-profile diff` compare deployed stack with current state
+- `pnpm exec cdk --profile your-profile synth` emits the synthesized CloudFormation template
 
 ## Updating dependencies
 
