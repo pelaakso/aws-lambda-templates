@@ -1,1 +1,3 @@
 .github/workflows/*.lock.yml linguist-generated=true merge=ours
+java/mvnw text eol=lf
+java/mvnw.cmd text eol=crlf

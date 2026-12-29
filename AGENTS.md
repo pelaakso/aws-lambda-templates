@@ -13,13 +13,14 @@ AWS CDK code is in `infra/`, where `bin/infra.ts` bootstraps stacks in `infra/li
 ## Build, Test, and Development Commands
 
 - `jenv exec ./gradlew build` (run from `java/`) compiles every template and executes the JUnit suite.
-- `jenv exec mvn clean install` (run from `java/`) compiles every template and executes the JUnit suite using Maven.
+- `jenv exec ./mvnw -B clean package` (run from `java/` with JDK 25) runs the same Maven build and tests as CI.
+- `jenv exec ./mvnw clean install` also installs the artifacts in the local Maven repository.
 - `jenv exec ./gradlew :blank-java:test` focuses on a single Java module; swap the project name as needed.
-- `jenv exec mvn -pl :blank-java -am clean package` confirms Maven consumers can build the template.
+- `jenv exec ./mvnw -pl :blank-java -am clean package` builds one template and its required modules from `java/`.
 - `pnpm install` sets up dependencies inside `infra/`.
 - `pnpm run build` type-checks the CDK project; `pnpm run test` runs Jest.
 - `pnpm run cdk -- synth` validates the stacks; add `diff` before deploys.
-- `pnpm run clean`, `jenv exec ./gradlew clean` and `jenv exec mvn clean` removes generated artifacts such as `build/`, `target/`, and `cdk.out/`.
+- `pnpm run clean`, `jenv exec ./gradlew clean` and `jenv exec ./mvnw clean` remove generated artifacts such as `build/`, `target/`, and `cdk.out/`.
 
 ## Coding Style & Naming Conventions
 
