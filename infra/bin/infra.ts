@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-import 'source-map-support/register';
 import * as cdk from 'aws-cdk-lib';
 import { JavaStack } from '../lib/java-stack';
 import { TypescriptStack } from '../lib/typescript-stack';
