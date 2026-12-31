@@ -16,6 +16,10 @@ Using:
 - `pnpm exec cdk --profile your-profile diff` compare deployed stack with current state
 - `pnpm exec cdk --profile your-profile synth` emits the synthesized CloudFormation template
 
+The CDK app is launched with `tsx`, which runs `bin/infra.ts` without type checking.
+`pnpm run build` runs `tsc --noEmit` to type-check the project.
+Run `pnpm run all` before deployment to lint, format, type-check and test the project.
+
 ## Updating dependencies
 
 - `pnpm run npm-check-updates -i --format group --cooldown 3d --target greatest|newest|minor|patch`, do not let ncu install dependencies
