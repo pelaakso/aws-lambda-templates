@@ -17,18 +17,7 @@ const compat = new FlatCompat({
 
 export default [
   {
-    ignores: [
-      '**/cdk.out/',
-      '**/node_modules/',
-      'bin/**/*.js',
-      'bin/**/*d.ts',
-      'lib/**/*.js',
-      'lib/**/*.d.ts',
-      'src/**/*.js',
-      'src/**/*.d.ts',
-      'test/**/*.js',
-      'test/**/*.d.ts',
-    ],
+    ignores: ['**/cdk.out/', '**/node_modules/'],
   },
   ...compat.extends(
     'eslint:recommended',

@@ -1,9 +1,6 @@
 {
   "name": "aws-lambda-templates",
   "version": "0.1.0",
-  "bin": {
-    "infra": "bin/infra.js"
-  },
   "engines": {
     "node": ">24.0.0 <27.0.0",
     "pnpm": ">=10.16.0",
@@ -11,8 +8,7 @@
   },
   "scripts": {
     "all": "pnpm run eslint && pnpm run prettier && pnpm run test",
-    "build": "tsc --noEmit",
-    "clean": "pnpx rimraf '+(bin|lib|functions|test|utils)/**/+(*.d.ts|*.js)'",
+    "build": "tsc",
     "eslint": "eslint .",
     "npm-check-updates": "npm-check-updates",
     "prettier": "prettier --check .",

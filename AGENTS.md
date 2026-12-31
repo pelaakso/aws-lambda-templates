@@ -20,7 +20,7 @@ AWS CDK code is in `infra/`, where `bin/infra.ts` bootstraps stacks in `infra/li
 - `pnpm install` sets up dependencies inside `infra/`.
 - `pnpm run build` type-checks the CDK project; `pnpm run test` runs Jest.
 - `pnpm run cdk -- synth` validates the stacks; add `diff` before deploys.
-- `pnpm run clean`, `jenv exec ./gradlew clean` and `jenv exec ./mvnw clean` remove generated artifacts such as `build/`, `target/`, and `cdk.out/`.
+- `jenv exec ./gradlew clean` and `jenv exec ./mvnw clean` remove generated artifacts such as `build/` and `target/`. The infra project no longer emits build output; see `infra/README.md` for removing stale files left by older checkouts.
 
 ## Coding Style & Naming Conventions
 
