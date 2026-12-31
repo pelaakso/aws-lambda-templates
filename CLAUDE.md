@@ -71,7 +71,7 @@ jenv exec ./mvnw -pl :blank-java-with-powertools -am clean package
 
 ### Lambda Configuration Patterns
 
-- All Lambdas use ARM64 architecture and Java 25/Node.js 24
+- All Lambdas use ARM64 architecture and Java 25/Node.js 26
 - Memory allocation uses constants from `infra/lib/constants.ts` (QUARTER_VCPU = 512MB)
 - Standard 15-second timeout
 - Environment variables for Java optimization: `JAVA_TOOL_OPTIONS: '-XX:+TieredCompilation -XX:TieredStopAtLevel=1'`
@@ -107,7 +107,7 @@ The project uses GitHub Actions with two workflows:
 
 - AWS CDK v2 for infrastructure
 - AWS Lambda Java Core/Events/Powertools
-- Node.js 24+ and Java 25 runtimes
+- Node.js 26.x and Java 25 runtimes
 - ESLint/Prettier for TypeScript code quality
 - Maven/Gradle for Java builds
 
@@ -124,7 +124,7 @@ The project uses GitHub Actions with two workflows:
 
 - [Maven Central Repository](https://search.maven.org/)
 - [Gradle User Manual](https://docs.gradle.org/current/userguide/userguide.html)
-- [Node.js 24 Documentation](https://nodejs.org/docs/latest-v24.x/api/)
+- [Node.js 26 Documentation](https://nodejs.org/docs/latest-v26.x/api/)
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/)
 
 ### Testing & Quality

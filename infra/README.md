@@ -3,7 +3,7 @@
 Using:
 
 - TypeScript 6.x
-- Node 24.x (at the time of writing the version supported by AWS Lambda)
+- Node.js 26.x
 - pnpm 10.22.0 or later
 
 ## Useful commands
